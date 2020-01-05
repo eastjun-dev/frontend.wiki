@@ -1,4 +1,4 @@
 - 온라인 세션
-  - 링크
+  - [191218 온라인 세션](https://github.com/EastjunDev/frontend/wiki/%5B191218%5D-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%84%B8%EC%85%98)
 - 규칙
-  - 라이프사이클
+  - [[라이프사이클]]
