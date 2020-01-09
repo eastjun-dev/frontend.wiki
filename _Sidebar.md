@@ -1,4 +1,5 @@
 - 온라인 세션
-  - [191218 온라인 세션](https://github.com/EastjunDev/frontend/wiki/%5B191218%5D-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%84%B8%EC%85%98)
+  - [191218 온라인 미팅](https://github.com/EastjunDev/frontend/wiki/%5B191218%5D-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%84%B8%EC%85%98)
+  - [[200109 온라인 미팅]]
 - 규칙
   - [[라이프사이클]]
